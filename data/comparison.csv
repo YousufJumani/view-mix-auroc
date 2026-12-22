@@ -1,0 +1,9 @@
+site,model,historical,rerun,matches_4dp
+nih,base,0.9342,0.9342152007188682,True
+nih,pool,0.9364,0.9363541918554144,True
+chexpert,base,0.792,0.7919849336049779,True
+chexpert,adabn,0.7985,0.7985453110786248,True
+chexpert,coral,0.6374,0.637421420205361,True
+chexpert,pool,0.9346,0.9346263336404351,True
+chexpert,base_clahe,0.7578,0.7578139486219654,True
+chexpert,pool_clahe,0.9294,0.9294454438977322,True

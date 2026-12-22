@@ -1,0 +1,7 @@
+site,split,images,patients,positives
+nih,train,24311,6462,717
+nih,val,5245,1385,151
+nih,test,5443,1385,126
+chexpert,train,26702,12195,18946
+chexpert,val,5645,2613,3970
+chexpert,test,5769,2614,4084

@@ -1,0 +1,1 @@
+2000 patient-cluster bootstrap draws shared across views and models. Seed 20261222. F = frontal, L = lateral. Deltas subtract the NIH baseline. 95% percentile confidence intervals. ECE uses 10 equal-width bins. Exploratory paired analysis.

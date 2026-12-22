@@ -1,0 +1,7 @@
+site,rule,threshold,TP,FP,TN,FN
+nih,default,0.5,18,18,5299,108
+nih,validation,0.045433979481458664,110,680,4637,16
+chexpert,default,0.5,162,1,1684,3922
+chexpert,validation,0.0454,2532,245,1440,1552
+chexpert_frontal,default,0.5,162,1,1197,3370
+chexpert_frontal,validation,0.0454,2532,245,953,1000

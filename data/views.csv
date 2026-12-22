@@ -1,0 +1,7 @@
+split,view,images,patients,positives
+train,frontal,21905,12193,16413
+train,lateral,4797,4010,2533
+val,frontal,4619,2612,3440
+val,lateral,1026,873,530
+test,frontal,4730,2614,3532
+test,lateral,1039,866,552

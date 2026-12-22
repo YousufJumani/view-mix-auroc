@@ -1,0 +1,52 @@
+   pool  eligible  lateral  lateral_percent
+  mixed     26702     4797        17.964946
+frontal     21905        0         0.000000
+Frontal pairs, all pairs, fraction 4231336 6881540 0.6148821339409493
+     model  all_auc  frontal_auc  pairs_with_lateral_concordance  frontal_contribution_to_delta  other_contribution_to_delta  all_mean  frontal_mean  lateral_mean
+      base 0.791985     0.833784                        0.725249                       0.000000                     0.000000  0.108836      0.132418      0.001481
+     adabn 0.798545     0.831855                        0.745363                      -0.001186                     0.007746  0.032129      0.039063      0.000560
+     coral 0.637421     0.682549                        0.565370                      -0.092991                    -0.061572  0.041646      0.050324      0.002139
+base_clahe 0.757814     0.788941                        0.708116                      -0.027573                    -0.006598  0.057263      0.069582      0.001179
+      pool 0.934626     0.939121                        0.927450                       0.064770                     0.077872  0.666488      0.718123      0.431421
+pool_clahe 0.929445     0.932480                        0.924601                       0.060686                     0.076774  0.622288      0.667933      0.414494
+Checked 152 point estimates and matched the run manifests.
+0.13516160626836435 0.2890207715133531 0.07463091438952871 -0.008088573819357348 -0.0026695233591554034 0.013587628021450426
+        site       model  positive_fraction  mean_score    Brier  bias_squared  residual_variance  skill_vs_sample_mean
+6   chexpert        base            0.70792     0.10884  0.53742       0.35890            0.17852              -1.59916
+7   chexpert       adabn            0.70792     0.03213  0.65153       0.45670            0.19484              -2.15103
+8   chexpert       coral            0.70792     0.04165  0.64973       0.44392            0.20580              -2.14229
+9   chexpert  base_clahe            0.70792     0.05726  0.61424       0.42336            0.19088              -1.97065
+10  chexpert        pool            0.70792     0.66649  0.09331       0.00172            0.09159               0.54874
+11  chexpert  pool_clahe            0.70792     0.62229  0.10741       0.00733            0.10007               0.48055
+Verified 20 controls against original baseline and matching paired export.
+                 delta_all  delta_front  delta_lat  delta_Brier  contrast
+adaptation n                                                             
+mixed      2496   0.006430    -0.002118  -0.023019     0.115830  0.008548
+           2500   0.006455    -0.002097  -0.023145     0.116068  0.008552
+frontal    2496  -0.000586    -0.008686  -0.024856     0.132265  0.008100
+           2500  -0.000547    -0.008622  -0.024854     0.132237  0.008075
+Largest absolute paired shift delta_all      0.000212
+delta_front    0.000262
+delta_lat      0.000391
+delta_Brier    0.001130
+contrast       0.000097
+dtype: float64
+Range of contrasts 0.0079280215133475 0.008623234488706
+positive all / frontal / lateral / Brier delta_all      10
+delta_front     0
+delta_lat       0
+delta_Brier    20
+contrast       20
+dtype: int64
+50 tied-score and cluster-weight trials plus 60 resampled contrasts passed
+method  observed  frontal  lateral  fixed_cross_order  view_only
+  base  0.791985 0.833784 0.509925           0.782555    0.57693
+ adabn  0.798545 0.831855 0.486177           0.780441    0.57693
+observed              0.00656
+frontal             -0.001929
+lateral             -0.023748
+fixed_cross_order   -0.002114
+view_only                 0.0
+dtype: object
+Mean bias fraction 0.8569955896519253
+PASS. No inference, checkpoint inspection or original patient-level bootstrap was run here.

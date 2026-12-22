@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this supplement with the accompanying methods note."
+title: "View mix and AUROC after adaptive batch normalization — analysis code and aggregate results"
+version: "1.0.0"
+authors:
+  - family-names: Nasurullah
+    given-names: Yousaf

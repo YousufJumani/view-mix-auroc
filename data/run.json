@@ -1,0 +1,27 @@
+{
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "opencv": "5.1.0",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "device": "cuda",
+  "threshold_nih": 0.045433979481458664,
+  "threshold_chex": 0.0454,
+  "replicates": 2000,
+  "seed": 20261218,
+  "checkpoints": {
+    "base": "69285f75969cd491dc18bc4287332b4cafe383d9ae31d943fc19a1f7f30aa95b",
+    "pool": "44d38e2669ac211982486627cccb9c90190529eb0ab59b084428ce945cca50ba",
+    "adabn": "fef2c91fbe3f0a37da23f9dad995990149bbd419dfaf7e36fed786d33b7f9ce1",
+    "coral": "dc438475fd4cdc8e294840390fd365f006d3e66b4f5fe9676cc4b488a2571154"
+  },
+  "split_sha256": {
+    "nih_train": "9da1888df3ea796203b8bc44e912d469626cadb9ada36fdbfd3685581ec00ed6",
+    "nih_val": "657d772fe33bdf3450881bed9158dd89f73058aca5834c60841b38e0c25f04ea",
+    "nih_test": "6c3ffe37ae44c1e823d31c2e545d4baf854e19c826c028ec665216c1b11b4c20",
+    "chexpert_train": "5c780b1f3f98f6167ddc2d7c1d10ef03c40aaf2851b5a88997bca4a02278460b",
+    "chexpert_val": "6daa410248e941bb1ffb7cf73351544f2b29c1c7a9e6c8432d125848247f1032",
+    "chexpert_test": "c2a9127ee5f9491f4e74ca5e522ed34c6ab1cf2a64b6dd411a3ddac51b3cc583"
+  }
+}
