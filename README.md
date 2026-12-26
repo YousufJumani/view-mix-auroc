@@ -1,5 +1,13 @@
 # View composition and AUROC
 
+Reproducibility archive for the research analysis **"View mix and AUROC after adaptive batch normalization — a worked example in cardiomegaly classification."** It examines how view composition affects aggregate discrimination metrics using exports from a chest X-ray classifier evaluation.
+
+- **Contents:** Python analysis, aggregate CSV results, figures and reproducibility checks.
+- **Start here:** [Version 1.0.0 research artifact](https://github.com/YousufJumani/view-mix-auroc/releases/tag/v1.0.0).
+- **Scope:** This archive supports an aggregate-data audit. It is not a clinical decision tool, an external validation of the classifier, or a claim of peer-reviewed publication. Original inference cannot be reproduced without authorized inputs and checkpoints.
+
+## Quick start
+
 Extract this folder intact. Use Python 3 with numpy, pandas, matplotlib and scikit-learn. Run the following from the extracted folder.
 
     python -m pip install numpy pandas matplotlib scikit-learn
